@@ -40,3 +40,8 @@ data/raw/                   source files, unmodified
 data/processed/             fighter_fights.csv, title_wins.csv, sample_funnel.json
 figures/figure1.png         Figure 1 of the proposal
 ```
+## Video Presentation
+🎥 [Watch the 5-minute recommendation brief](https://youtu.be/VHnOXAkgMME)
+
+## Adversarial Q&A
+Questions and defenses are documented in the [Issues tab](../../issues).
