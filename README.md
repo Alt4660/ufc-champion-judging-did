@@ -45,3 +45,13 @@ figures/figure1.png         Figure 1 of the proposal
 
 ## Adversarial Q&A
 Questions and defenses are documented in the [Issues tab](../../issues).
+
+## Dashboard
+(https://ufc-champion-judging-did-cjzyjuhyuex6mt5eubvfox.streamlit.app/). Slide the share of the pre-title jump that is anticipation to see how the champion premium and its interval change, the code is in `proj/dashboard/`.
+
+## Additional scripts
+- `proj/scripts/add_odds.py` adds betting odds to the fighter-fight table.
+- `proj/scripts/decision_share_check.py` checks whether title winners fights end in decisions more often after the title.
+- `proj/scripts/pre_title_bump_check.py` checks whether fighters perform better in the two fights before the title.
+
+Run each from the `proj` folder, for example `python scripts/pre_title_bump_check.py`.
