@@ -1,0 +1,23 @@
+{
+  "question": "Do UFC judges favor the champion?",
+  "threshold": 0.10,
+  "sample": {"rows": 8064, "fighters": 2094, "treated_fighters": 106},
+  "specs": [
+    {"name": "A. No controls", "est": -0.12, "se": 0.038},
+    {"name": "B. Baseline (five fight stats)", "est": -0.035, "se": 0.028},
+    {"name": "B2. Baseline, odds sample", "est": -0.043, "se": 0.040},
+    {"name": "C. B2 plus betting odds", "est": -0.059, "se": 0.039},
+    {"name": "D. Baseline plus title and 5-round indicators", "est": -0.019, "se": 0.029},
+    {"name": "Drop last two pre-title fights (TWFE)", "est": 0.013, "se": 0.033},
+    {"name": "Imputation, drop the pre-title bump", "est": 0.046, "ci_low": -0.034, "ci_high": 0.127, "note": "207 fights, 48 fighters; SE implied by the CI"}
+  ],
+  "corrected": {"est": 0.046, "ci_low": -0.034, "ci_high": 0.127},
+  "bump": {"est": 0.096, "se": 0.040, "label": "jump in vote share in the last fight before the title, with the five fight-stat controls"},
+  "event_study": [
+    {"t": "3rd before", "est": -0.023},
+    {"t": "2nd before", "est": 0.081, "se": 0.040},
+    {"t": "last before", "est": 0.096, "se": 0.040},
+    {"t": "1st after", "est": 0.026},
+    {"t": "2nd after", "est": 0.008}
+  ]
+}
