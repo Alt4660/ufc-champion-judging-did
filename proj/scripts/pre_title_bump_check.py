@@ -13,7 +13,7 @@ The coefficients show changes in the 3rd, 2nd and 1st fights before the title
 import numpy as np
 import pandas as pd
 
-d = pd.read_csv("data/processed/fighter_fights_odds.csv", parse_dates=["date", "title_win_date"])
+d = pd.read_csv("data/processed/fighter_fights_odds.csv.gz", parse_dates=["date", "title_win_date"])
 perf = ["d_total_sig_landed", "d_total_td_success", "d_total_ctrl_seconds", "d_total_kd", "d_total_sub_att"]
 d = d.dropna(subset=perf + ["vote_share"])
 d = d.sort_values(["fighter", "date"]).reset_index(drop=True)
